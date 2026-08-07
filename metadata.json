@@ -1,0 +1,6 @@
+{
+  "name": "Android x86_64 OS",
+  "description": "An interactive Android x86_64 operating system simulator with multi-window multitasking, custom launcher integration, x86_64 system architecture inspector, ADB shell, and Material You UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
